@@ -14,7 +14,7 @@ const ShareButton = () => {
       setCopied(true);
       toast({
         title: "Link copied!",
-        description: "Share this special birthday message with others",
+        description: "Share this special birthday message on behalf of his children",
       });
       
       setTimeout(() => setCopied(false), 2000);

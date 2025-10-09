@@ -57,7 +57,7 @@ const Index = () => {
             <Heart className="w-8 h-8 text-accent fill-accent animate-float" style={{ animationDelay: "1s" }} />
           </div>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-light mb-12">
-            Wishing you a day as amazing as you are. You're my biggest inspiration.
+            Wishing you a day as amazing as you are. On behalf of your children, we celebrate you and all the love you give.
           </p>
           <Link to="/gallery">
             <Button 
@@ -81,17 +81,20 @@ const Index = () => {
               </h2>
               <div className="space-y-4 text-lg md:text-xl text-foreground/90 leading-relaxed">
                 <p>
-                  Dad, you're not just my father, you're my hero, my mentor, and one of my greatest inspiration and motiavtion.
+                  Dad, you're not just our father, you're our hero, our mentor, and one of our greatest inspiration and motiavtion.
                 </p>
                 <p>
-                  Every lesson you've taught me, every sacrifice you've made, and every moment we've shared
-                  has shaped me into who I am today.
+                  Every lesson you've taught us, every sacrifice you've made, and every moment we've shared
+                  has shaped us into who we are today.
                 </p>
                 <p className="text-primary font-semibold text-2xl">
                   You're the best dad anyone could ask for.
                 </p>
                 <p>
                   Here's to your special day, and to many more years of laughter, love, and unforgettable memories together.
+                </p>
+                <p className="text-center text-lg font-semibold text-primary italic">
+                  Precious, Nnamdi, Nneoma, Lucky and Prosper
                 </p>
               </div>
               <div className="pt-6">

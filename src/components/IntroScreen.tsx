@@ -49,6 +49,9 @@ const IntroScreen = ({ onComplete }: IntroScreenProps) => {
         <h1 className="text-5xl md:text-7xl font-bold font-playfair text-primary-foreground">
           🎉 Happy Birthday, Dad! 🎉
         </h1>
+        <p className="mt-2 text-lg md:text-xl text-primary-foreground/90 font-medium">
+          On behalf of your children, we celebrate you and all the love you give.
+        </p>
         <div className="flex items-center justify-center gap-4">
           <div className="w-12 h-1 bg-primary-foreground/50 rounded-full animate-pulse" />
           <div className="w-16 h-1 bg-primary-foreground rounded-full animate-pulse" style={{ animationDelay: "0.2s" }} />
